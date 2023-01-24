@@ -63,3 +63,7 @@ _Hier is de scenario ook goed volbracht, ze wisten beiden locatie te vinden van 
 
 Mijn website moet duidelijker aangeven wat je kan doneren en dat het echt gaat om plantjes aangezien stekjes ook verwarrend is.
 
+**Oplossing**
+
+Ik ga dit oplossen doormiddel mijn kop titel te veranderen dat je hier je plant kan ruilen en doneren in plaats van stekjes.
+
