@@ -20,17 +20,41 @@ De eerste code & design review deed ik met Mohktar Akle hij gaf mij feedback hoe
 
 ## 3. Mijn User test
 
-Voor het testen begon ik met een aantal taken op te schrijven wat de gebruiker moet uitvogelen of het goed werkt. De taken die in mij opkwamen waren:
+**Voor het testen heb ik een aantal taken bedacht om te testen:**
 
+* Je wilt alle stekjes bekijken
+* Je wilt een stekje doneren
+* Je wilt meer weten over de website
+* Je wilt de organisatie bezoeken
 
+**Vervolgens heb ik ook wat scenarios bedacht:**
 
-Lijst van scenarios:
+1. Je hebt een stekje thuis, maar die zou je graag willen ruilen met een ander.
+2. Het stikt van de stekjes in je huis en bent van plan om er 1 weg te geven.
+3. Je vraagt je af welke soorten stekjes er allemaal beschikbaar zijn.
+4. Je bent benieuwd wie de oprichters zijn van de organisatie.
 
 
 **Feedback test:**
 
+Ik heb mijn test gedaan met Maaike en Nazneen
+
 Scenario 1:
+
+_Dit ging ging prima beiden dames wisten gelijk dat ze konden klikken op de "ruil" button_
 
 Scenario 2:
 
+_Hier moesten ze beiden wel even na denken en was het niet heel duidelijk dat de optie "Doneren" echt te maken het met stekje doneren, dat kon ook geld doneren zijn bijv._
+
 Scenario 3:
+
+_Hier is de scenario ook goed volbracht ze wisten beide dat ze op de navigatie balk naar overzicht pagina konden gaan_
+
+Scenario 4:
+
+_Hier is de scenario ook goed volbracht, ze wisten beiden "over ons" pagina te vinden_
+
+Scenario 5:
+
+_Hier is de scenario ook goed volbracht, ze wisten beiden locatie te vinden van de organisatie_
