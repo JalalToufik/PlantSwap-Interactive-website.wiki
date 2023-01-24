@@ -58,3 +58,8 @@ _Hier is de scenario ook goed volbracht, ze wisten beiden "over ons" pagina te v
 Scenario 5:
 
 _Hier is de scenario ook goed volbracht, ze wisten beiden locatie te vinden van de organisatie_
+
+**Conclusie**
+
+Mijn website moet duidelijker aangeven wat je kan doneren en dat het echt gaat om plantjes aangezien stekjes ook verwarrend is.
+
