@@ -1,6 +1,6 @@
 # Fix the flow interactive website
 
-## **1. Mijn gecodeerde interactie**
+## 1. Mijn gecodeerde interactie
 
 Voor dit project heb ik één interacties ontworpen. Dit speelt zich af wanneer de gebruiker een stekje wil ruilen en krijgt vervolgens eerst zijn gekozen stekje te zien en daarna komt het volgend scherm te voorschijn met een formulier, doormiddel van javascript. 
 
@@ -10,7 +10,7 @@ Voor dit project heb ik één interacties ontworpen. Dit speelt zich af wanneer 
 
 
 
-## **2. Mijn code/design review **
+## 2. Mijn code/design review 
 
 De eerste code & design review deed ik met Mohktar Akle hij gaf mij feedback hoe ik mijn interactie kon laten werken aangezien ik er wel moeite mee had. Hij gaf mij feedback hoe ik de { toggleBtn.addEventListener('click', function() } kan gebruiken. Dit hielp mij enorm.
 
@@ -18,7 +18,7 @@ De eerste code & design review deed ik met Mohktar Akle hij gaf mij feedback hoe
 
 
 
-## **3. Mijn User test**
+## 3. Mijn User test
 
 Voor het testen begon ik met een aantal taken op te schrijven wat de gebruiker moet uitvogelen of het goed werkt. De taken die in mij opkwamen waren:
 
