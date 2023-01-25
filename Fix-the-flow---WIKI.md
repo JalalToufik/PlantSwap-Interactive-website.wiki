@@ -1,5 +1,7 @@
 # Fix the flow interactive website
 
+**Mijn Wireflow:** https://github.com/jtoufik/fix-the-flow-wireflow/wiki/Fix-the-Flow---Wireflow#ontwerpen
+
 ## 1. Mijn gecodeerde interactie
 
 Voor dit project heb ik één interacties ontworpen. Dit speelt zich af wanneer de gebruiker een stekje wil ruilen en krijgt vervolgens eerst zijn gekozen stekje te zien en daarna komt het volgend scherm te voorschijn met een formulier, doormiddel van javascript. 
