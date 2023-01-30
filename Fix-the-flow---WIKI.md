@@ -14,10 +14,9 @@ Voor dit project heb ik één interacties ontworpen. Dit speelt zich af wanneer 
 
 ## 2. Mijn code/design review 
 
-De eerste code & design review deed ik met Mohktar Akle hij gaf mij feedback hoe ik mijn interactie kon laten werken aangezien ik er wel moeite mee had. Hij gaf mij feedback hoe ik de { toggleBtn.addEventListener('click', function() } kan gebruiken. Dit hielp mij enorm.
+Ik had nog geen code klaar om die te laten reviewen op de vrijdagen, maar Joost heeft er later wel naar kunnen kijken en heeft een aantal issues voor mij kunnen inschieten.  
 
-![image](https://user-images.githubusercontent.com/112856590/214430387-2fca7fde-ed25-442c-934e-079b2f66b72d.png)
-
+Hier de link naar mijn issues : https://github.com/jtoufik/PlantSwap-Interactive-website/issues
 
 
 ## 3. Mijn User test
