@@ -11,6 +11,10 @@ Voor dit project heb ik één interacties ontworpen. Dit speelt zich af wanneer 
 ![image](https://user-images.githubusercontent.com/112856590/214428921-70b88bf3-9d53-4a11-a364-35e05c97aae4.png)
 
 
+Na de workshops over formulieren opmaken van (Suus). Heb ik geleerd hoe je “States” kan vormgeven en ervoor zorgen dat de gebruiker juiste feedback ontvangt, dit was voor mij ook heel tof en leerzaam. Voorheen maakte ik bijvoorbeeld eerst gebruik van “div” elementen in mijn formulieren maar na de workshop heb ik geleerd dat je ook gebruik kan maken van “fieldsets/legends”. 
+
+![image](https://user-images.githubusercontent.com/112856590/216088868-98c357c9-d4f9-4813-ba06-d96d24b535eb.png)
+
 
 ## 2. Mijn code/design review 
 
